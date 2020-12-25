@@ -135,9 +135,9 @@ Requisitos do Hyper-V:                     Extensão de Modo de Monitor VM: Sim
                                            Prevenção de Execução de Dados Disponível: Sim
 ```
 
-## comando para ativar o hyper-V
+## Comando para ativar o hyper-V
 
-Ao digitar yes o systema será reiniciado.
+Ao digitar _yes_ o systema será reiniciado.
 
 ```
 PS C:\Windows\system32> Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
