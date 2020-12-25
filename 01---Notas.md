@@ -137,7 +137,7 @@ Requisitos do Hyper-V:                     Extensão de Modo de Monitor VM: Sim
 
 ## Comando para ativar o hyper-V
 
-Ao digitar _yes_ o systema será reiniciado.
+Ao digitar _yes_ o sistema será reiniciado.
 
 ```
 PS C:\Windows\system32> Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
